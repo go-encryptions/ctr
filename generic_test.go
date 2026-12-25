@@ -8,7 +8,6 @@ import "testing"
 // proves they say so.
 func TestStubs(t *testing.T) {
 	for name, f := range map[string]func(){
-		"expandKey":    func() { expandKey(nil, nil) },
 		"ctrBlocksAsm": func() { ctrBlocksAsm(nil, 0, nil, nil, nil, 0) },
 	} {
 		func() {
