@@ -1,2 +1,4 @@
+github.com/go-encryptions/aeskeys v0.1.0 h1:tSWCa2hxeLjjtCIduYK3fRDA5XA6hs46dY8CTBeXHmg=
+github.com/go-encryptions/aeskeys v0.1.0/go.mod h1:HV/7N4ABQa41Tlpb979eDqamMylwhlklVHZ24+H5i7o=
 golang.org/x/sys v0.51.0 h1:GiQbI5SIsPK6ijvHbEJTccHfVpu1NeUOzk2I0ojkU/s=
 golang.org/x/sys v0.51.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
